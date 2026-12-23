@@ -58,6 +58,61 @@ for fruit in fruits:
     print(fruit)
     print("are sweet")
 
+seven_names = ["Carson" , "Green" , "Marlon" , "McDermitt" , "Bright" , "Jordana" , "Bob"]
+for name in seven_names:
+    print(name)
+print("And Carla too")
+
+
+#BAILING OUT OF A LOOP
+#The syntax
+#for x in items:
+#if condition:
+#  [do this...]
+#  break
+#do this
+#The square brackets in this example aren’t part of the code. They indicate that
+#what is between the brackets is optional. 
+answers = ["A" , "B" , "C" , "D"]
+for answer in answers:
+    if answer == "":
+        print("Incomplete")
+        break
+    print(answer)
+print("Loop is done")
+
+
+
+answers = ["A" , "B" , "" , "D"]
+for answer in answers:
+    if answer == "":
+        print("Incomplete")
+        break
+    print(answer)
+print("loop is done")
+
+
+#LOOPING WITH CONTINUE
+
+answers = ["A" , "C" , "", "D"]
+for answer in answers:
+    if answer == "":
+        print("Incomplete")
+        continue
+    print(answer)
+print("Loop is done")
+
+
+
+#NESTING LOOPS
+#outer loop
+for outer in ["First" , "Second" , "Third"]:
+    print(outer)
+    #Inner loop
+    for inner in range(3):
+        print(inner + 1)
+print("Both loops are done")
+#out of both loops here
 
 
 
